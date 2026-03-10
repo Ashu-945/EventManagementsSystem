@@ -38,7 +38,7 @@ const Footer = () => {
                             </a>
                             <a
                                 className="btn-ripple btn-shine inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-bold text-white hover:bg-white/15 transition-colors border border-white/10"
-                                href="https://wa.me/12345678900?text=Hi!%20I%20want%20to%20book%20decoration%20for%20my%20event."
+                                href="https://wa.me/918454063120?text=Hi!%20I%20want%20to%20book%20decoration%20for%20my%20event."
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

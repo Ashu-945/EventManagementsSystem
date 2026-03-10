@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 const FloatingWhatsApp = () => {
     return (
         <motion.a
-            href="https://wa.me/12345678900?text=Hi!%20I%20would%20like%20to%20know%20more%20about%20your%20event%20decoration%20services."
+            href="https://wa.me/918454063120?text=Hi!%20I%20would%20like%20to%20know%20more%20about%20your%20event%20decoration%20services."
             target="_blank"
             rel="noopener noreferrer"
             className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 bg-[#25D366] text-white p-3.5 sm:p-4 rounded-full shadow-xl hover:shadow-2xl hover:scale-110 transition-all duration-300 flex items-center justify-center pulse-soft"
